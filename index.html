@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Flashcards - João</title>
+
+<!-- Fonte bonita -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffe4ec, #fff0f5);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 40px;
+    gap: 25px;
+}
+
+.card {
+    width: 230px;
+    height: 160px;
+    perspective: 1000px;
+    cursor: pointer;
+}
+
+.inner {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.7s ease;
+    transform-style: preserve-3d;
+    position: relative;
+}
+
+.card.flipped .inner {
+    transform: rotateY(180deg);
+}
+
+.front, .back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 18px;
+    padding: 18px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    backface-visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.front {
+    background: linear-gradient(135deg, #ff4fa3, #ff85c1);
+    color: white;
+    font-weight: 500;
+}
+
+.back {
+    background: linear-gradient(135deg, #ffd1e6, #ffe4ec);
+    color: #333;
+    transform: rotateY(180deg);
+    font-weight: 600;
+}
+</style>
+
+</head>
+<body>
+
+<div class="card" onclick="flip(this)">
+  <div class="inner">
+    <div class="front">Como foi a resposta de João ao chamado de Jesus?</div>
+    <div class="back">Mateus 4:22</div>
+  </div>
+</div>
+
+<div class="card" onclick="flip(this)">
+  <div class="inner">
+    <div class="front">Como João era conhecido no início?</div>
+    <div class="back">Marcos 3:17</div>
+  </div>
+</div>
+
+<div class="card" onclick="flip(this)">
+  <div class="inner">
+    <div class="front">Como a Bíblia mostra a intimidade de João?</div>
+    <div class="back">João 13:23</div>
+  </div>
+</div>
+
+<div class="card" onclick="flip(this)">
+  <div class="inner">
+    <div class="front">Quem permaneceu com Jesus na cruz?</div>
+    <div class="back">João 19:25-26</div>
+  </div>
+</div>
+
+<div class="card" onclick="flip(this)">
+  <div class="inner">
+    <div class="front">O que Jesus pediu a João na cruz?</div>
+    <div class="back">João 19:26-27</div>
+  </div>
+</div>
+
+<div class="card" onclick="flip(this)">
+  <div class="inner">
+    <div class="front">Como João reagiu ao túmulo vazio?</div>
+    <div class="back">João 20:8</div>
+  </div>
+</div>
+
+<div class="card" onclick="flip(this)">
+  <div class="inner">
+    <div class="front">Com quem João estava mais próximo de Jesus?</div>
+    <div class="back">Mateus 17:1</div>
+  </div>
+</div>
+
+<div class="card" onclick="flip(this)">
+  <div class="inner">
+    <div class="front">Onde vemos o lado impulsivo de João?</div>
+    <div class="back">Lucas 9:54</div>
+  </div>
+</div>
+
+<div class="card" onclick="flip(this)">
+  <div class="inner">
+    <div class="front">O que aconteceu com João por sua fé?</div>
+    <div class="back">Apocalipse 1:9</div>
+  </div>
+</div>
+
+<div class="card" onclick="flip(this)">
+  <div class="inner">
+    <div class="front">Qual a principal mensagem de João?</div>
+    <div class="back">1 João 4:7</div>
+  </div>
+</div>
+
+<script>
+function flip(card) {
+    card.classList.toggle("flipped");
+}
+</script>
+
+</body>
+</html>
